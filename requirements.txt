@@ -1,0 +1,22 @@
+## PHARMA-BRAIN Dependencies
+## 100% REAL DATA - No database, no random generation
+
+# Market data (REAL NSE prices from Yahoo Finance)
+yfinance>=0.2.30
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Alternate data (clinical trials, news scraping)
+requests>=2.31.0
+feedparser>=6.0.10
+beautifulsoup4>=4.12.0
+
+# Dashboard & Visualization
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Date/time handling
+python-dateutil>=2.8.2
+

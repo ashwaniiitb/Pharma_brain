@@ -1,0 +1,78 @@
+fid,name,isin,nse_ticker,bse_ticker,bse_code,accord_code,bloomberg_ticker,gics_sector,gics_industry_group,gics_industry,amfi_sector,amfi_industry,amfi_house,status
+5,Pharmacia Healthcare Ltd(Merged),INE252B01025,,,,,,35,3520.0,352020.0,,,,Merged
+39,Astrazeneca Pharma India Ltd,INE203A01020,,,,,,35,3520.0,352020.0,,,,Active
+79,Bliss GVS Pharma Ltd,INE416D01022,,,,,,35,3520.0,352020.0,,,,Active
+90,Abbott India Ltd,INE358A01014,,,,,,35,3520.0,352020.0,,,,Active
+96,Burroughs Wellcome (India) Ltd (Merged),INE157A01010,,,,,,35,3520.0,352020.0,,,,Merged
+114,Cipla Ltd,INE059A01026,,,,,,35,3520.0,352020.0,,,,Active
+127,Wyeth Ltd(Merged),INE378A01012,,,,,,35,3520.0,352020.0,,,,Merged
+149,Procter & Gamble Health Ltd,INE199A01012,,,,,,35,3520.0,352020.0,,,,Active
+194,German Remedies Ltd (Merged),INE382A01014,,,,,,35,3520.0,352020.0,,,,Merged
+195,Glaxosmithkline Pharmaceuticals Ltd,INE159A01016,,,,,,35,3520.0,352020.0,,,,Active
+256,Sanofi India Ltd,INE058A01010,,,,,,35,3520.0,352020.0,,,,Active
+303,J B Chemicals & Pharmaceuticals Ltd,INE572A01036,,,,,,35,3520.0,352020.0,,,,Active
+434,Pfizer Ltd,INE182A01018,,,,,,35,3520.0,352020.0,,,,Active
+469,Ranbaxy Laboratories Ltd (Merged),INE015A01028,,,,,,35,3520.0,352020.0,,,,Merged
+501,Brabourne Enterprises Ltd(merged),INE629A01018,,,,,,35,3520.0,352020.0,,,,Merged
+577,Unichem Laboratories Ltd,INE351A01035,,,,,,35,3520.0,352020.0,,,,Active
+592,Jubilant Pharmova Ltd,INE700A01033,,,,,,35,3520.0,352020.0,,,,Active
+632,Alembic Ltd,INE426A01027,,,,,,35,3520.0,352020.0,,,,Active
+815,Dr Reddys Laboratories Ltd,INE089A01023,,,,,,35,3520.0,352020.0,,,,Active
+998,Zandu Realty Ltd(Merged),INE719A01017,,,,,,35,3520.0,352020.0,,,,Merged
+1973,IOL Chemicals & Pharmaceuticals Ltd,INE485C01011,,,,,,35,3520.0,352020.0,,,,Active
+2086,Sequent Scientific Ltd,INE807F01027,,,,,,35,3520.0,352020.0,,,,Active
+2171,Jagsonpal Pharmaceuticals Ltd,INE048B01027,,,,,,35,3520.0,352020.0,,,,Active
+2685,Morepen Laboratories Ltd,INE083A01026,,,,,,35,3520.0,352020.0,,,,Active
+2717,Kopran Ltd,INE082A01010,,,,,,35,3520.0,352020.0,,,,Active
+2770,Vysali Pharmaceuticals Ltd,INE153G01016,,,,,,35,3520.0,352020.0,,,,Active
+2975,Aarti Drugs Ltd,INE767A01016,,,,,,35,3520.0,352020.0,,,,Active
+3026,Lupin Ltd,INE326A01037,,,,,,35,3520.0,352020.0,,,,Active
+3135,Orchid Pharma Ltd,INE191A01027,,,,,,35,3520.0,352020.0,,,,Active
+3285,Marksans Pharma Ltd,INE750C01026,,,,,,35,3520.0,352020.0,,,,Active
+3616,Torrent Pharmaceuticals Ltd,INE685A01028,,,,,,35,3520.0,352020.0,,,,Active
+3617,Ipca Laboratories Ltd,INE571A01038,,,,,,35,3520.0,352020.0,,,,Active
+3697,Krebs Biochemicals & Industries Ltd,INE268B01013,,,,,,35,3520.0,352020.0,,,,Active
+3794,Shasun Pharmaceuticals Ltd(Merged),INE317A01028,,,,,,35,3520.0,352020.0,,,,Merged
+4052,Elder Health Care Ltd,INE950E01010,,,,,,35,3520.0,352020.0,,,,Active
+4325,Sun Pharmaceuticals Industries Ltd,INE044A01036,,,,,,35,3520.0,352020.0,,,,Active
+4401,Hikal Ltd,INE475B01022,,,,,,35,3520.0,352020.0,,,,Active
+4464,Caplin Point Laboratories Ltd,INE475E01026,,,,,,35,3520.0,352020.0,,,,Active
+4596,Mylan Laboratories Ltd,INE604D01023,,,,,,35,3520.0,352020.0,,,,Active
+4655,Elder Project Ltd,INE975E01017,,,,,,35,3520.0,352020.0,,,,Active
+4666,Aurobindo Pharma Ltd,INE406A01037,,,,,,35,3520.0,352020.0,,,,Active
+4684,Natco Pharma Ltd,INE987B01026,,,,,,35,3520.0,352020.0,,,,Active
+4867,Tonira Pharma Ltd(merged),INE844F01012,,,,,,35,3520.0,352020.0,,,,Merged
+4916,Suven Pharmaceuticals Ltd,INE495B01038,,,,,,35,3520.0,352020.0,,,,Active
+5031,Shilpa Medicare Ltd,INE790G01031,,,,,,35,3520.0,352020.0,,,,Active
+5611,Elder Pharmaceuticals Ltd,INE975A01015,,,,,,35,3520.0,352020.0,,,,Active
+7927,Ind-Swift Laboratories Ltd,INE915B01019,,,,,,35,3520.0,352020.0,,,,Active
+8020,KDL Biotech Ltd,INE746A01010,,,,,,35,3520.0,352020.0,,,,Active
+8021,Wockhardt Ltd,INE049B01025,,,,,,35,3520.0,352020.0,,,,Active
+12420,Panacea Biotec Ltd,INE922B01023,,,,,,35,3520.0,352020.0,,,,Active
+12579,Indoco Remedies Ltd,INE873D01024,,,,,,35,3520.0,352020.0,,,,Active
+12632,Granules India Ltd,INE101D01020,,,,,,35,3520.0,352020.0,,,,Active
+13504,Ajanta Pharma Ltd,INE031B01049,,,,,,35,3520.0,352020.0,,,,Active
+14482,FDC Ltd,INE258B01022,,,,,,35,3520.0,352020.0,,,,Active
+14546,Gland Pharma Ltd,INE068V01023,,,,,,35,3520.0,352020.0,,,,Active
+14801,Biocon Ltd,INE376G01013,,,,,,35,3520.0,352020.0,,,,Active
+16996,Strides Pharma Science Ltd,INE939A01011,,,,,,35,3520.0,352020.0,,,,Active
+19299,Alkem Laboratories Ltd,INE540L01014,,,,,,35,3520.0,352020.0,,,,Active
+19816,Advanced Enzyme Technologies Ltd,INE837H01020,,,,,,35,3520.0,352020.0,,,,Active
+20600,Glenmark Pharmaceuticals Ltd,INE935A01035,,,,,,35,3520.0,352020.0,,,,Active
+20883,Zydus Lifesciences Ltd,INE010B01027,,,,,,35,3520.0,352020.0,,,,Active
+21188,Divis Laboratories Ltd,INE361B01024,,,,,,35,3520.0,352020.0,,,,Active
+22130,Dishman Pharmaceuticals and Chemicals Ltd(Merged),INE353G01020,,,,,,35,3520.0,352020.0,,,,Merged
+24759,Fresenius Kabi Oncology Ltd,INE575G01010,,,,,,35,3520.0,352020.0,,,,Active
+29300,Piramal Phytocare Ltd(Merged),INE122J01015,,,,,,35,3520.0,352020.0,,,,Merged
+33402,Dr.Datsons Labs Ltd,INE928K01013,,,,,,35,3520.0,352020.0,,,,Active
+34531,Medplus Health Services Ltd,INE804L01022,,,,,,35,3520.0,352020.0,,,,Active
+38451,Mankind Pharma Ltd,INE634S01028,,,,,,35,3520.0,352020.0,,,,Active
+40294,Alembic Pharmaceuticals Ltd,INE901L01018,,,,,,35,3520.0,352020.0,,,,Active
+45955,Laurus Labs Ltd,INE947Q01028,,,,,,35,3520.0,352020.0,,,,Active
+66197,ERIS Lifesciences Ltd,INE406M01024,,,,,,35,3520.0,352020.0,,,,Active
+67697,Dishman Carbogen Amcis Ltd,INE385W01011,,,,,,35,3520.0,352020.0,,,,Active
+70281,Solara Active Pharma Sciences Ltd,INE624Z01016,,,,,,35,3520.0,352020.0,,,,Active
+72610,Concord Biotech Ltd,INE338H01029,,,,,,35,3520.0,352020.0,,,,Active
+74679,Suven Pharmaceuticals Ltd,INE03QK01018,,,,,,35,3520.0,352020.0,,,,Active
+75599,Glenmark Life Sciences Ltd,INE03Q201024,,,,,,35,3520.0,352020.0,,,,Active
+76066,Piramal Pharma Ltd,INE0DK501011,,,,,,35,3520.0,352020.0,,,,Active
